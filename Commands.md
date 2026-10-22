@@ -1,10 +1,10 @@
-# Commands Wiki
 Op de LauSi SMP hebben we veel plugins die commands hebben en we maken zelf ook custom commands. Maar welke zijn er en wat doen ze? Daar kom je hier achter
 
 ## Wegwijzer
-[Basis commands](#basis-commands)
-[Economy Commands](#economy-commands)
-[PvP Commands](#pvp-commands)
+> [!IMPORTANT]
+> * [Basis commands](#basis-commands)
+> * [Economy Commands](#economy-commands)
+> * [PvP Commands](#pvp-commands)
 
 # Basis commands
 Dit zijn de allerbelangrijkste commands die je waarschijnlijk veel gaat gebruiken
