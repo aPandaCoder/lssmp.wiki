@@ -1,5 +1,3 @@
-<br><hr><br>
-
 <table width="100%" style="border: none; border-collapse: collapse; background: transparent;">
   <tr style="border: none; background: transparent;">
    <td align="right" style="border: none; vertical-align: middle;">
