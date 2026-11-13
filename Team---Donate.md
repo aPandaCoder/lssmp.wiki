@@ -1,15 +1,19 @@
 # Ons Team
 ## Hoofd
-> ### <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/4112cf99-1f7c-4573-8d70-a4020039bfee" /> aPandaGod12 - Simon
+
+> <img align="left" height="75" alt="3D Aanzicht aPandaGod12" src="https://github.com/user-attachments/assets/d0b54db8-4112-484c-b5b8-ee605a2b4acb" />
+
+> ### <img width="16" height="16" alt="Skin Hoofd vooraanzicht aPandaGod12" src="https://github.com/user-attachments/assets/4112cf99-1f7c-4573-8d70-a4020039bfee" /> aPandaGod12 - Simon
 > Owner ● Builder ● Progammeur
+
 <br>
-> <img height="432" alt="image" src="https://github.com/user-attachments/assets/d0b54db8-4112-484c-b5b8-ee605a2b4acb" />
-> Tester
 
+> <img align="left" height="75" alt="3D Aanzicht LauLauMC3271" src="https://github.com/user-attachments/assets/92bf24dd-fce8-4f7b-96bc-d4cdca86671f" />
 
+> ### <img width="16" height="16" alt="Skin Hoofd vooraanzicht LauLauMC3271" src="https://github.com/user-attachments/assets/e094237c-3325-4930-af1e-7c2d1d5bad0b" /> LauLauMC3271 - Laurens
+> Owner ● PvPer
 
-> ### LauLauMC3271 - Laurens
-> Owner
+<br>
 
 ## Belangrijke personen
 > ### StefanJupy - Stefan
