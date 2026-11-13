@@ -12,8 +12,11 @@ Je kan een Plushie Pod craften! Het 1 wol (Kleur maakt niet uit) en 1 diamond of
 
 <details>
 <summary>Recipe Screenshot</summary>
+<img width="95%" alt="ac8cfa3d448498cab015545e82d9b03102a024dd" src="https://github.com/user-attachments/assets/0bd8693e-5382-4d65-9377-2d682b339d4d" />
+<img width="95%" alt="77cee937724a29bae1adad0c1b59451d3c8ddcd9" src="https://github.com/user-attachments/assets/2828118a-edef-459e-9f0e-8b1e1f18353d" />
 
 </details>
+
 ## Gebruik
 Je kan de plushies gewoon plaatsen in je base of op andere plekken
 Als je een Plushie pod heb gemaakt hoef je alleen maar op "right-click" te klikken en je opend de pod waar je 1 van de 100+ opties kan krijgen
