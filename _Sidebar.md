@@ -4,6 +4,9 @@
 <br>
 
 > [!NOTE]
-> * ### [Homepage](https://github.com/aPandaCoder/lssmp/wiki/)
-> * ### [Commands Wiki](https://github.com/aPandaCoder/lssmp/wiki/Commands)
-> * ### [Regels Wiki](https://github.com/aPandaCoder/lssmp/wiki/Regels)
+> * ### [Home](https://github.com/aPandaCoder/lssmp/wiki)
+> * ### [Commands](https://github.com/aPandaCoder/lssmp/wiki/Commands)
+> * ### [Custom Features](https://github.com/aPandaCoder/lssmp/wiki/Custom-Features)
+> * ### [Plugins en Datapacks](https://github.com/aPandaCoder/lssmp/wiki/Plugins-en-Datapacks)
+> * ### [Regels](https://github.com/aPandaCoder/lssmp/wiki/Regels)
+> * ### [Team Donate](https://github.com/aPandaCoder/lssmp/wiki/Team---Donate)
