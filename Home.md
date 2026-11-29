@@ -2,6 +2,8 @@
 
 > [!CAUTION]
 > De wiki is nog in Aplha en de meetse dingen werken of kloppen niet
+<img width="637" height="357" alt="image" src="https://github.com/user-attachments/assets/74a32558-0411-498f-b7a7-ee4cbfd360c0" />
+
 
 Leer hier alles over de regels, commands en meer!
 
